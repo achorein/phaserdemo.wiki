@@ -1,1 +1,1 @@
-test
+[https://github.com/achorein/phaserdemo/wiki/Propri%C3%A9t%C3%A9s-de-la-tilemap](Propriété de la tilemap)
