@@ -13,10 +13,7 @@
 | offsetX  | non | offset x en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
 | offsetY  | non | offset y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
 | miror    | non | definie si une symetrie vertical est nécessaire | false |
-| fallingTime | non | Temps en milliseconde avant que le bloc tombe |  |
-| pushable | non | Definie si l'utilisateur peux pousser le bloc qui est alors soumis à la gravité | false |
-| destructable | non | Définie si le bloc disparait quand on lui tire dessus | false |
-| lock     | non | couleur de la clé qui déverouille le bloc (red/green/blue/yellow) | |
+
 
 ## bloc
 
@@ -29,6 +26,10 @@
 | velocity | non | Vitesse de l'ennemi | -75 |
 | offset   | non | offset x et y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
 | alpha    | non | défini le niveau de transparence en pourcentage (ex: 1 pas transparent, 0.5 à moitier transparent) | 1 |
+| fallingTime | non | Temps en milliseconde avant que le bloc tombe |  |
+| pushable | non | Definie si l'utilisateur peux pousser le bloc qui est alors soumis à la gravité | false |
+| destructable | non | Définie si le bloc disparait quand on lui tire dessus | false |
+| lock     | non | couleur de la clé qui déverouille le bloc (red/green/blue/yellow) | |
 
 ## bonus
 |  propriété | obligatoire | description  | default  |
