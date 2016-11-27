@@ -52,6 +52,6 @@
 | bulletSpeed | oui | Définie la vitesse du projectile en pixel par secondes | |
 | fireRate | oui | Définie l'intervalle de temps entre deux tir en milliseconde | |
 | fireAngle | non | angle de tir (right, left, up, down) | right |
-| angularVelocity | applique une rotation sur le projectile en degree par seconde (ex: 720) | 0 |
+| angularVelocity | non | applique une rotation sur le projectile en degree par seconde (ex: 720) | 0 |
 | sprite   | non | définie le sprite ou atlas à utiliser (bullet-fire, bullet-water, bullet-laser, bullet-knife) | bullet-fire |
 | gravity  | non | Rend les projectile sensible à la gravité en pixel/secondes (ex: 250) | O |
