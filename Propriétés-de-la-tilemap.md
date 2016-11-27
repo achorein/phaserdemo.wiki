@@ -1,6 +1,7 @@
 # Layer Game
 
 ## enemy
+
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | enemy    | oui | Definie le tile comme un enemy | false |
@@ -16,6 +17,7 @@
 | lock     | non | couleur de la clé qui déverouille le bloc (red/green/blue/yellow) | |
 
 ## bloc
+
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | bloc     | oui | Definie le tile comme un bloc | false |
@@ -25,3 +27,31 @@
 | velocity | non | Vitesse de l'ennemi | -75 |
 | offset   | non | offset x et y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
 | miror    | non | definie si une symetrie vertical est nécessaire | false |
+
+## bonus
+|  propriété | obligatoire | description  | default  |
+|----------|-----|--------------------------------|-------|
+| points | oui | Nombre de points que rapporte le bonus |  |
+
+## clé
+|  propriété | obligatoire | description  | default  |
+|----------|-----|--------------------------------|-------|
+| key| oui | couleur de la clé (en interne qui est associé à un bloc de type lock) |  |
+
+## start
+|  propriété | obligatoire | description  | default  |
+|----------|-----|--------------------------------|-------|
+| start | oui | Definie l'emplacement où le joueur commance le niveau | false |
+
+# Layer bloc
+
+## pièges / cannons
+
+|  propriété | obligatoire | description  | default  |
+|----------|-----|--------------------------------|-------|
+| bulletSpeed | oui | Définie la vitesse du projectile en pixel par secondes | |
+| fireRate | oui | Définie l'intervalle de temps entre deux tir en milliseconde | |
+| fireAngle | non | angle de tir (right, left, up, down) | right |
+| angularVelocity | applique une rotation sur le projectile en degree par seconde (ex: 720) | 0 |
+| sprite   | non | définie le sprite ou atlas à utiliser (bullet-fire, bullet-water, bullet-laser, bullet-knife) | bullet-fire |
+| gravity  | non | Rend les projectile sensible à la gravité en pixel/secondes (ex: 250) | O |
