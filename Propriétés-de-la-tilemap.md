@@ -10,6 +10,8 @@
 | scale    | non | Pourcentage de la taille d'origine | 1 (100%) |
 | velocity | non | Vitesse de l'ennemi | -75 |
 | offset   | non | offset x et y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
+| offsetX  | non | offset x en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
+| offsetY  | non | offset y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
 | miror    | non | definie si une symetrie vertical est nécessaire | false |
 | fallingTime | non | Temps en milliseconde avant que le bloc tombe |  |
 | pushable | non | Definie si l'utilisateur peux pousser le bloc qui est alors soumis à la gravité | false |
@@ -26,7 +28,7 @@
 | scale    | non | Pourcentage de la taille d'origine | 1 (100%) |
 | velocity | non | Vitesse de l'ennemi | -75 |
 | offset   | non | offset x et y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
-| miror    | non | definie si une symetrie vertical est nécessaire | false |
+| alpha    | non | défini le niveau de transparence en pourcentage (ex: 1 pas transparent, 0.5 à moitier transparent) | 1 |
 
 ## bonus
 |  propriété | obligatoire | description  | default  |
@@ -37,6 +39,23 @@
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | key| oui | couleur de la clé (en interne qui est associé à un bloc de type lock) |  |
+
+## PNJ
+
+|  propriété | obligatoire | description  | default  |
+|----------|-----|--------------------------------|-------|
+| pnj      | oui | Définie le tile comme un PNJ| false |
+| sprite   | non | Définie le sprite ou atlas à utiliser | ninjagirl |
+| atlas    | non | Utilisation d'un atlas (spritesheet avec json associé) | false |
+| scale    | non | Pourcentage de la taille d'origine | 1 (100%) |
+| offset   | non | Offset x et y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
+| offsetX  | non | Offset x en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
+| offsetY  | non | Offset y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
+| miror    | non | Définie si une symétrie vertical est nécessaire | false |
+| text     | non | Définie si une symétrie vertical est nécessaire | false |
+| textOffsetX | non | Offset x en pixel ou positionner le texte par rapport à l'emplacement du sprite| 32 |
+| textOffsetY | non | Offset y en pixel ou positionner le texte par rapport à l'emplacement du sprite | -64 |
+| textTime | non | Temps en millisecondes pendant lequel le texte apparaît | 4000 |
 
 ## start
 |  propriété | obligatoire | description  | default  |
