@@ -1,3 +1,7 @@
+Layers disponibles dans une tilemap par ordre d'affichage : 
+- Layer de type tile : front, game, blocs, back, backUnderground
+- Layer de type object : deathCollision, gameCollision, playerCollision, stairCollision
+
 # Layer Game
 
 ## enemy
@@ -5,7 +9,7 @@
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | enemy    | oui | Definie le tile comme un enemy | false |
-| sprite   | non | définie le sprite ou atlas à utiliser | spider |
+| sprite   | non | définie le sprite ou atlas à utiliser (frog, snail, bee, bat, spider, mouse, fly) | spider |
 | atlas    | non | Utilisation d'un atlas (spritesheet avec json associé) | false |
 | scale    | non | Pourcentage de la taille d'origine | 1 (100%) |
 | velocity | non | Vitesse de l'ennemi | -75 |
