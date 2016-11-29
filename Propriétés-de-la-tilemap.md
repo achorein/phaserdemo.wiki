@@ -38,7 +38,8 @@ Layers disponibles dans une tilemap par ordre d'affichage :
 ## bonus
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
-| points | oui | Nombre de points que rapporte le bonus |  |
+| points | non | Nombre de points que rapporte le bonus | 0 |
+| life | non | Indique si il s'agit d'une vie | false |
 
 ## clé
 |  propriété | obligatoire | description  | default  |
