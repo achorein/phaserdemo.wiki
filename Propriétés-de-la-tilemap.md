@@ -84,3 +84,17 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 | angularVelocity | non | applique une rotation sur le projectile en degree par seconde (ex: 720) | 0 |
 | sprite   | non | définie le sprite ou atlas à utiliser (bullet-fire, bullet-water, bullet-laser, bullet-knife) | bullet-fire |
 | gravity  | non | Rend les projectile sensible à la gravité en pixel/secondes (ex: 250) | O |
+
+# Layer back
+
+## Fin de niveau
+|  propriété | obligatoire | description  | default  |
+|----------|-----|--------------------------------|-------|
+| end | oui | Quand le joueur est sur ce tile, l'appuie sur la touche action (flèche du haut) déclenche la fin le niveau (victory) | false |
+
+## Téléporteur
+Quand le joueur est sur ce tile, l'appuie sur la touche action (flèche du haut) déclenche la téléportation du joueur à un autre endroit de la map.
+|  propriété | obligatoire | description  | default  |
+|----------|-----|--------------------------------|-------|
+| teleportX | oui | Coordonnée X de destination en nombre de tile (0 tout à gauche) | 0 |
+| teleportY | oui | Coordonnée Y de destination en nombre de tile (0 tout en haut) | 0 |
