@@ -36,16 +36,19 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 | lock     | non | couleur de la clé qui déverrouille le bloc (red/green/blue/yellow) | |
 
 ## Bonus
+
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | points | oui | Nombre de points que rapporte le bonus | 0 |
 
 ## Vie
+
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | life | oui | Indique si il s'agit d'une vie | false |
 
 ## Clé
+
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | key| oui | couleur de la clé (en interne) qui est associé à un bloc de type lock (ex: red, green, blue, yellow) |  |
@@ -68,6 +71,7 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 | textTime | non | Temps en millisecondes pendant lequel le texte apparaît | 4000 |
 
 ## Position de départ
+
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | start | oui | Définie l'emplacement où le joueur commence le niveau | false |
@@ -88,12 +92,15 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 # Layer back
 
 ## Fin de niveau
+
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | end | oui | Quand le joueur est sur ce tile, l'appuie sur la touche action (flèche du haut) déclenche la fin le niveau (victory) | false |
 
 ## Téléporteur
+
 Quand le joueur est sur ce tile, l'appuie sur la touche action (flèche du haut) déclenche la téléportation du joueur à un autre endroit de la map.
+
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | teleportX | oui | Coordonnée X de destination en nombre de tile (0 tout à gauche) | 0 |
