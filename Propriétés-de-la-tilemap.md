@@ -38,17 +38,17 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 ## Bonus
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
-| points | non | Nombre de points que rapporte le bonus | 0 |
+| points | oui | Nombre de points que rapporte le bonus | 0 |
 
 ## Vie
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
-| life | non | Indique si il s'agit d'une vie | false |
+| life | oui | Indique si il s'agit d'une vie | false |
 
 ## Clé
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
-| key| oui | couleur de la clé (en interne qui est associé à un bloc de type lock) |  |
+| key| oui | couleur de la clé (en interne) qui est associé à un bloc de type lock (ex: red, green, blue, yellow) |  |
 
 ## PNJ
 
