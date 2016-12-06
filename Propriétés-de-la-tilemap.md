@@ -34,6 +34,8 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 | pushable | non | Definie si l'utilisateur peux pousser le bloc qui est alors soumis à la gravité | false |
 | destructable | non | Définie si le bloc disparaît quand on lui tire dessus | false |
 | lock     | non | couleur de la clé qui déverrouille le bloc (red/green/blue/yellow) | |
+| switchname | non | identifiant du levier ayant une action sur ce bloc | |
+| switchaction | non | action a réaliser sur ce bloc lors de l'activation du levier (destroy) | |
 
 ## Bonus
 
@@ -105,3 +107,12 @@ Quand le joueur est sur ce tile, l'appuie sur la touche action (flèche du haut)
 |----------|-----|--------------------------------|-------|
 | teleportX | oui | Coordonnée X de destination en nombre de tile (0 tout à gauche) | 0 |
 | teleportY | oui | Coordonnée Y de destination en nombre de tile (0 tout en haut) | 0 |
+
+## Leviers
+
+|  propriété | obligatoire | description  | default  |
+|----------|-----|--------------------------------|-------|
+| switchname | oui | Identifiant du levier qui devra être utilisé sur les blocs qui interagissent avec celui-ci | false |
+| tileOn | oui | Identifiant du tile représentant le levier activé |  |
+| tileOff | oui | Identifiant du tile représentant le levier désactivé | |
+| timer | oui | Temps en millisecondes avant que le levier ne se désactive tout seul | |
