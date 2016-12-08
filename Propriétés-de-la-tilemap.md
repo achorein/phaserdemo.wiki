@@ -8,7 +8,7 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
-| enemy    | oui | Définie le tile comme un enemy | false |
+| enemy    | oui | Définie le tile comme un ennemie | false |
 | sprite   | non | Définie le sprite ou atlas à utiliser (frog, snail, bee, bat, spider, mouse, fly, snowman) | spider |
 | atlas    | non | Utilisation d'un atlas (spritesheet avec json associé : pingun, zombiemale, zombiefemale) | false |
 | scale    | non | Pourcentage de la taille d'origine | 1 (100%) |
@@ -17,6 +17,7 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 | offsetX  | non | offset x en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
 | offsetY  | non | offset y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
 | miror    | non | Définie si une symétrie vertical est nécessaire | false |
+| invincible    | non | Ennemie ne pouvant pas être tué | false |
 
 
 ## Bloc
