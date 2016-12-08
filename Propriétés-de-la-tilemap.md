@@ -18,6 +18,7 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 | offsetY  | non | offset y en pixel ou positionner le sprite par rapport à l'emplacement du tile | 16 |
 | miror    | non | Définie si une symétrie vertical est nécessaire | false |
 | invincible    | non | Ennemie ne pouvant pas être tué | false |
+| gravity | non | Indique si la gravité est appliquée sur l'ennemie | false |
 
 
 ## Bloc
