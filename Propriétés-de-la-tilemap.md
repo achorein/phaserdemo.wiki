@@ -116,7 +116,7 @@ Quand le joueur est sur ce tile, l'appuie sur la touche action (flèche du haut)
 |  propriété | obligatoire | description  | default  |
 |----------|-----|--------------------------------|-------|
 | switchname | oui | Identifiant du levier qui devra être utilisé sur les blocs qui interagissent avec celui-ci | |
-| switchaction | oui| action a réaliser sur ce bloc lors de l'activation du levier (destroy) | |
+| switchaction | oui| action a réaliser sur ce bloc lors de l'activation du levier (destroy, fire) | |
 | tileOn | oui | Identifiant du tile représentant le levier activé |  |
 | tileOff | oui | Identifiant du tile représentant le levier désactivé | |
 | switchtimer | non | Temps en millisecondes avant que le levier ne se désactive tout seul | |
