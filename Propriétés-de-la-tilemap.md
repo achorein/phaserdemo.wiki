@@ -88,9 +88,11 @@ Layers (calques) disponibles dans une tilemap par ordre d'affichage :
 | bulletSpeed | oui | Définie la vitesse du projectile en pixel par secondes | |
 | fireRate | oui | Définie l'intervalle de temps entre deux tir en milliseconde | |
 | fireAngle | non | angle de tir (right, left, up, down) | right |
+| holdfire | non | indique si l'arme ne doit pas tirer par défaut | false |
 | angularVelocity | non | applique une rotation sur le projectile en degree par seconde (ex: 720) | 0 |
 | sprite   | non | définie le sprite ou atlas à utiliser (bullet-fire, bullet-water, bullet-laser, bullet-knife) | bullet-fire |
 | gravity  | non | Rend les projectile sensible à la gravité en pixel/secondes (ex: 250) | O |
+| switchname | non | identifiant du levier ayant une action sur ce bloc | |
 
 # Layer back
 
@@ -118,3 +120,4 @@ Quand le joueur est sur ce tile, l'appuie sur la touche action (flèche du haut)
 | tileOn | oui | Identifiant du tile représentant le levier activé |  |
 | tileOff | oui | Identifiant du tile représentant le levier désactivé | |
 | switchtimer | non | Temps en millisecondes avant que le levier ne se désactive tout seul | |
+| switchonlyonce | non | Indique que le levier est à usage unique | false |
